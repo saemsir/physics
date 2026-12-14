@@ -1,0 +1,33 @@
+{
+  "history": [
+    {
+      "passed": false,
+      "rule": "missing_dep",
+      "ts": 1797273101
+    }
+  ],
+  "path_events": {
+    "data/video_batches/": [
+      {
+        "check": "batch-plan",
+        "failed": true,
+        "ts": 1797273099
+      }
+    ],
+    "tests/": [
+      {
+        "check": "unittest",
+        "failed": true,
+        "ts": 1797273099
+      }
+    ]
+  },
+  "rules": {
+    "missing_dep": {
+      "applied": 1,
+      "fixed": 0,
+      "last_used": 1797273099
+    }
+  },
+  "schema_version": 1
+}
